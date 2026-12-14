@@ -20,7 +20,7 @@ export default function NameInput({ value, onChange, phoneNumber, onPhoneChange,
         value={value}
         disabled={disabled}
         placeholder="Ví dụ: Nguyễn Văn A"
-        onChange={(event) => onChange(event.target.value)}
+        onChange={(event) => onChange(event.target.value)} 
       />
       <label className="name-label" htmlFor="player-phone">Số điện thoại</label>
       <input

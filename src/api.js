@@ -6,6 +6,14 @@ export async function fetchPrizes() {
   return response.json()
 }
 
+export async function fetchSpinHistory(beforeId = null) {
+  const params = new URLSearchParams({ limit: '20' })
+  if (beforeId !== null) params.set('before_id', String(beforeId))
+  const response = await fetch(`${API_BASE}/api/spins?${params}`)
+  if (!response.ok) throw new Error('Không tải được lịch sử quay')
+  return response.json()
+}
+
 export async function createSpin(playerName, phoneNumber, address) {
   const response = await fetch(`${API_BASE}/api/spins`, {
     method: 'POST',
