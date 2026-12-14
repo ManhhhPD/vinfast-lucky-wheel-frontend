@@ -134,7 +134,10 @@ export default function App() {
         )}
       </main>
 
-      <footer className="footer">© {new Date().getFullYear()} Vinfast Hoàng Anh - Chương trình vòng quay may mắn</footer>
+      <footer className="footer">
+        <a className="history-link" href={`${import.meta.env.BASE_URL}lich-su-quay`}>Lịch sử quay</a>
+        <p>© {new Date().getFullYear()} Vinfast Hoàng Anh - Chương trình vòng quay may mắn</p>
+      </footer>
 
       <ResultModal prize={result?.prize} playerName={name.trim()} onClose={() => setResult(null)} />
     </div>
